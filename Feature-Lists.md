@@ -1,13 +1,18 @@
 # Combat System #
 
-* Each actor has the following base stats: Vitality, Power, Potency, Accuracy, Endurance, Resistance, Dexterity, Awareness, Luck
-* Each actor has the following derived stats: HP, Physical Attack, Magical Attack, Physical Defense, Magical Defense, Evasion, and Initiative.
-* Each actor has the following hidden stats: Damage Resistance (each element), Crit%, <others>
-* Each actor possesses at least one skill (Attack), and usually more. Skills are their own object distinct from the actor.
+* Each actor has the following base stats: Vitality, Power, Potency, Dexterity, Endurance, Resistance, Awareness, Luck.
+* Each actor has the following derived stats: Wounds, Armor, Damage Resistance (each damage type), Evasion, Initiative.
+* Each actor has the following hidden stats: Wound Growth, as well as growth constants for each base stat.
+* Each actor possesses at least one skill (Attack), and usually more.
+* Each actor should be able to have individual mechanics defined above and beyond unique skill lists.
 
 ## Base Stats ##
 
-* Vitality: Increases HP by a certain (value? percentage?). Also gives a minor bonus to all damage resistances.
-* Power: Increases Physical Attack.
-* Potency: Increase Magical Attack.
-* Accuracy: Improves the hit percentage of each skill. 
+* Vitality: Provides minor benefits to all damage resistances. As well, each time the actor levels up, Vitality is added to the Wound Growth hidden stat. When Wound Growth has reached a certain threshold, the actor gains a new wound.
+* Power: Used to determine base damages for all physical skills.
+* Potency: Used to determine base damages for all magical skills.
+* Dexterity: Provides a significant bonus to accuracy with all skills, and a minor bonus to evasion chance and initiative.
+* Endurance: Determines the baseline value for an actor's armor. Furthermore, provides resistance to physical damage.
+* Resistance: Provides a minor bonus to an actor's armor, and primary resistance values for all non-physical damage types.
+* Awareness: Provides a minor bonus to accuracy with all skills, and significantly improves both initiative and evasion chance.
+* Luck: Provides minor bonuses to most chance-based or variable actions (for instance, damage rolls and hit percent, but not wounds, resistances or armor).
