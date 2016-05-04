@@ -6,7 +6,7 @@
 * Each actor possesses at least one skill (Attack), and usually more.
 * Each actor should be able to have individual mechanics defined above and beyond unique skill lists.
 
-## Base Stats ##
+### Base Stats ###
 
 * Vitality: Provides minor benefits to all damage resistances. As well, each time the actor levels up, Vitality is added to the Wound Growth hidden stat. When Wound Growth has reached a certain threshold, the actor gains a new wound.
 * Power: Used to determine base damages for all physical skills.
