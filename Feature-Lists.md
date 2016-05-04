@@ -1,4 +1,4 @@
-# Combat System #
+## Combat System ##
 
 * Each actor has the following base stats: Vitality, Power, Potency, Dexterity, Endurance, Resistance, Awareness, Luck.
 * Each actor has the following derived stats: Wounds, Armor, Damage Resistance (each damage type), Evasion, Initiative.
