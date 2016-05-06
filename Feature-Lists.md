@@ -5,6 +5,8 @@
 * Each actor has the following hidden stats: Wound Growth, as well as growth constants for each base stat.
 * Each actor possesses at least one skill (Attack), and usually more.
 * Each actor should be able to have individual mechanics defined above and beyond unique skill lists.
+* Each actor should be able to equip items in a number of different slots. Ideally, it should be possible to define item types and slots in client code, so that different games using the engine can produce different equipment set-ups.
+* ENEMY-SPECIFIC: Enemies should be able to specify at minimum two slots which can contain items of any type for use by various systems (for instance, item rewards at battle end or theft).
 
 ### Base Stats ###
 
