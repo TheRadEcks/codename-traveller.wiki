@@ -1,3 +1,14 @@
+## Overworld Systems ##
+
+* The player should be able to move cardinally in any direction (up, down, left or right). Should diagonal movement be allowed?
+* Note that this assumes a grid-based movement system. If the players aren't limited to moving in tile alignment, diagonal movement should not only be allowed but is mandatory.
+* The player should be able to interact with the environment using at least one key - which will speak with NPCs or inspect environment objects.
+* The player should have one key which calls up the in-game menu. Options should be a sub-menu of this menu, not a separate menu.
+
+## Menu Systems ##
+
+* Features
+
 ## Combat System ##
 
 * Each actor has the following base stats: Vitality, Power, Potency, Dexterity, Endurance, Resistance, Awareness, Luck.
