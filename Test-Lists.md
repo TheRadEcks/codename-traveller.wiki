@@ -5,8 +5,7 @@
 
 ## graphicMap.hpp ##
 
-* Map should construct appropriately.
-* Bitmap images should load in correctly.
+* **Bitmap images should load in correctly.**
 * Object should destruct if an exception is thrown.
 * Object should destruct correctly when it leaves scope.
 
